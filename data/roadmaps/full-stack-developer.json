@@ -1,0 +1,149 @@
+{
+  "id": "full-stack-developer",
+  "title": "Full Stack Developer",
+  "description": "Learn to design, develop, and deploy complete web applications from modern interactive user interfaces to robust server logic, databases, and microservices.",
+  "marketDemand": "Extremely High",
+  "avgSalary": "$90,000 - $135,000",
+  "difficulty": "Intermediate",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Frontend Basics & Core Languages",
+      "description": "Learn the structural foundation of the web: HTML5, CSS3, layouts, responsiveness, and core Javascript logic.",
+      "estimatedWeeks": 4,
+      "skills": ["HTML5 & Semantic Elements", "CSS3 Flexbox & Grid layouts", "Responsive Design & Media Queries", "JavaScript Basics (ES6+)", "Git & GitHub Version Control"],
+      "projects": [
+        {
+          "name": "Responsive Portfolio Website",
+          "description": "A dark-themed personal portfolio showcasing projects, contact forms, and fluid CSS responsive grid layouts."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Responsive Web Design Certification",
+          "url": "https://www.freecodecamp.org/learn/responsive-web-design/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "JavaScript Algorithms & Data Structures",
+          "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/",
+          "provider": "FreeCodeCamp"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: Modern Frontend Frameworks (React & CSS Frameworks)",
+      "description": "Understand component-based UI programming, state management, hooks, and utility-first CSS engines.",
+      "estimatedWeeks": 6,
+      "skills": ["React.js Components & Props", "State Management (useState, useEffect)", "Tailwind CSS Layouts", "TypeScript for Safe Code", "Single Page Apps (SPA) Routing"],
+      "projects": [
+        {
+          "name": "Interactive Task Planner Board",
+          "description": "A Trello-like drag-and-drop workspace manager displaying tasks categorized by columns and persisted via LocalStorage."
+        },
+        {
+          "name": "Weather Dashboard Web App",
+          "description": "A visual client searching weather statistics across APIs, featuring custom graphs and dynamic backgrounds based on climate."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Scrimba Learn React Course",
+          "url": "https://scrimba.com/learn/learnreact",
+          "provider": "Scrimba (Free)"
+        },
+        {
+          "name": "React Documentation Beta",
+          "url": "https://react.dev/learn",
+          "provider": "React Official"
+        },
+        {
+          "name": "Tailwind CSS Documentation",
+          "url": "https://tailwindcss.com/docs",
+          "provider": "Tailwind Labs"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Backend Systems & RESTful APIs",
+      "description": "Build web servers, handle network requests, and manage authentication mechanisms securely.",
+      "estimatedWeeks": 6,
+      "skills": ["Node.js & Express.js Framework", "RESTful API Design Patterns", "JWT (JSON Web Tokens) Security", "Middleware Architecture", "Error Handling & Logging"],
+      "projects": [
+        {
+          "name": "Secure E-Commerce Backend",
+          "description": "A REST API server handling user registration, encrypted passwords, inventory products, and order histories."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Relational Database Course",
+          "url": "https://www.freecodecamp.org/learn/relational-database/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Express.js Handbook",
+          "url": "https://expressjs.com/",
+          "provider": "Express Official"
+        },
+        {
+          "name": "The Odin Project: NodeJS Course",
+          "url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs",
+          "provider": "The Odin Project"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: Database Design & ORM/ODM integration",
+      "description": "Explore SQL vs NoSQL. Connect backends securely to cloud databases and perform data validation.",
+      "estimatedWeeks": 5,
+      "skills": ["Relational Databases (PostgreSQL)", "NoSQL Datastores (MongoDB)", "Prisma ORM", "Mongoose Object Modeling", "Transaction Integrity & Indexing"],
+      "projects": [
+        {
+          "name": "Real-time Chat Application",
+          "description": "A chat dashboard combining a NoSQL datastore for history storage and Socket.io for instantaneous message deliveries."
+        }
+      ],
+      "resources": [
+        {
+          "name": "MongoDB University Courses",
+          "url": "https://learn.mongodb.com/",
+          "provider": "MongoDB Inc."
+        },
+        {
+          "name": "Prisma Quickstart Guide",
+          "url": "https://www.prisma.io/docs/getting-started",
+          "provider": "Prisma Team"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Production-Ready Full Stack Frameworks & Cloud MLOps",
+      "description": "Adopt meta-frameworks like Next.js for server rendering, caching, and deploy scalable builds onto Vercel.",
+      "estimatedWeeks": 7,
+      "skills": ["Next.js (App Router, Server Actions)", "Server-side Rendering (SSR) & Static Generation (SSG)", "WebSockets", "Dockerizing Applications", "CI/CD Platforms & Vercel/AWS"],
+      "projects": [
+        {
+          "name": "Collaborative Workspace Platform",
+          "description": "A SaaS-like application running Next.js SSR, offering project kanban boards, live document editing via WebSockets, and user teams."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Next.js Learning Course",
+          "url": "https://nextjs.org/learn",
+          "provider": "Vercel Official"
+        },
+        {
+          "name": "Full Stack Open Course",
+          "url": "https://fullstackopen.com/en/",
+          "provider": "University of Helsinki"
+        }
+      ]
+    }
+  ]
+}

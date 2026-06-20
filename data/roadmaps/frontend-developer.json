@@ -1,0 +1,149 @@
+{
+  "id": "frontend-developer",
+  "title": "Frontend Developer",
+  "description": "Master building highly responsive, accessible, interactive, and visually stunning web interfaces using React, Next.js, and modern CSS engines.",
+  "marketDemand": "High",
+  "avgSalary": "$85,000 - $130,000",
+  "difficulty": "Beginner-Friendly",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Semantic HTML5, CSS3, & Modern Layouts",
+      "description": "Establish a bulletproof foundation in structural web elements, custom styling, Flexbox/Grid alignment models, and fluid responsive design.",
+      "estimatedWeeks": 4,
+      "skills": ["Semantic HTML5 Layouts", "CSS Flexbox & CSS Grid", "Responsive Web Design & Media Queries", "CSS Variables & Themes", "Git & GitHub Basics"],
+      "projects": [
+        {
+          "name": "Corporate Service Landing Page",
+          "description": "A fully responsive multi-section landing page with floating navigation, grid pricing cards, and theme options built using pure CSS variables."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Learn CSS Layout",
+          "url": "https://www.freecodecamp.org/learn/responsive-web-design/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Flexbox Froggy & Grid Garden",
+          "url": "https://flexboxfroggy.com/",
+          "provider": "Codepip Games"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: Core JavaScript & DOM Manipulation",
+      "description": "Transition from static styling to dynamic pages using modern JavaScript (ES6+), event listeners, API integrations, and async programming.",
+      "estimatedWeeks": 5,
+      "skills": ["ES6+ Javascript Syntax", "DOM Selections & Updates", "Events, Bubbling, & Capturing", "Asynchronous fetch & Promises", "Browser Storage (LocalStorage, SessionStorage)"],
+      "projects": [
+        {
+          "name": "Crypto Rate Dashboard",
+          "description": "Fetch real-time cryptocurrency values from public endpoints, display lists with searchable fields, and cache search history locally."
+        },
+        {
+          "name": "Custom Keyboard Quiz Game",
+          "description": "A fast-paced interactive quiz relying on keyboard shortcuts, timing bars, dynamic score updates, and CSS animations."
+        }
+      ],
+      "resources": [
+        {
+          "name": "JavaScript First Steps",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps",
+          "provider": "MDN Web Docs"
+        },
+        {
+          "name": "JavaScript.info Tutorials",
+          "url": "https://javascript.info/",
+          "provider": "JavaScript.info"
+        },
+        {
+          "name": "Eloquent JavaScript Book",
+          "url": "https://eloquentjavascript.net/",
+          "provider": "Marijn Haverbeke"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: React.js & Styling Solutions",
+      "description": "Master declarative UI programming. Build highly reusable component architectures, manage React hook life-cycles, and integrate Tailwind CSS.",
+      "estimatedWeeks": 6,
+      "skills": ["React Virtual DOM & JSX", "React Hooks (useState, useEffect, useRef)", "Tailwind CSS Utility Design", "Forms Handling & Formik/React-Hook-Form", "CSS Modules & Styled Components"],
+      "projects": [
+        {
+          "name": "Visual Project Board (Kanban)",
+          "description": "A React board allowing users to drag tasks between status columns, append custom labels, search cards, and export files."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Scrimba React Bootcamp",
+          "url": "https://scrimba.com/learn/learnreact",
+          "provider": "Scrimba"
+        },
+        {
+          "name": "React Hooks Explained",
+          "url": "https://react.dev/reference/react",
+          "provider": "React Official Docs"
+        },
+        {
+          "name": "Tailwind CSS Layout Guidelines",
+          "url": "https://tailwindcss.com/docs/utility-first",
+          "provider": "Tailwind Labs"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: State Management & TypeScript",
+      "description": "Implement robust global state management patterns and enforce static typing parameters to build clean, maintainable enterprise software.",
+      "estimatedWeeks": 5,
+      "skills": ["Redux Toolkit / Zustand", "Context API & UseReducer", "TypeScript Types, Interfaces, & Generics", "React Router DOM", "Unit Testing (Jest & React Testing Library)"],
+      "projects": [
+        {
+          "name": "Music Streaming Hub Interface",
+          "description": "A complex multi-view music app with global audio state (Zustand), customized volume sliders, active playlists, and strict type safety."
+        }
+      ],
+      "resources": [
+        {
+          "name": "TypeScript Deep Dive",
+          "url": "https://basarat.gitbook.io/typescript/",
+          "provider": "Basarat Ali Syed"
+        },
+        {
+          "name": "Zustand State Guide",
+          "url": "https://zustand-demo.pmnd.rs/",
+          "provider": "Poimandres"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Next.js Meta-Framework, Web Vitals, & Cloud Deployments",
+      "description": "Optimize and scale interfaces using Next.js. Focus on image optimizations, SEO, Core Web Vitals, and deploy to Vercel/Netlify.",
+      "estimatedWeeks": 6,
+      "skills": ["Next.js App Router (SSR, SSG, ISR)", "Core Web Vitals Optimization", "SEO Metadata & OpenGraph", "Tailwind Theme Customizations", "CI/CD & Vercel Deployments"],
+      "projects": [
+        {
+          "name": "Fast News Aggregator",
+          "description": "A high-performance Next.js application fetching global news dynamically, utilizing ISR caching, and boasting 100/100 Lighthouse scores."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Next.js Core Course",
+          "url": "https://nextjs.org/learn",
+          "provider": "Vercel"
+        },
+        {
+          "name": "Web Dev Metrics & Vitals",
+          "url": "https://web.dev/vitals/",
+          "provider": "Google Chrome Team"
+        }
+      ]
+    }
+  ]
+}

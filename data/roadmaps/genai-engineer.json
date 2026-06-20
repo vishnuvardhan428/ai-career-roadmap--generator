@@ -1,0 +1,149 @@
+{
+  "id": "genai-engineer",
+  "title": "Generative AI Engineer",
+  "description": "Master the art of building production-grade applications using Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), vector databases, and autonomous AI agents.",
+  "marketDemand": "Very High",
+  "avgSalary": "$145,000 - $190,000",
+  "difficulty": "Advanced",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Foundation of AI & Python Programming",
+      "description": "Acquire solid programming skills in Python and learn essential mathematical concepts for artificial intelligence and machine learning.",
+      "estimatedWeeks": 4,
+      "skills": ["Python Programming", "NumPy & Pandas", "OOP in Python", "Git & GitHub Version Control", "Basic Linear Algebra & Calculus"],
+      "projects": [
+        {
+          "name": "Intelligent Data Analyzer",
+          "description": "A CLI python tool that reads CSV datasets, performs automated cleanups, computes statistical metrics, and plots trends."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Harvard CS50 Python Course",
+          "url": "https://cs50.harvard.edu/python/",
+          "provider": "Harvard University (Free)"
+        },
+        {
+          "name": "Scientific Computing with Python",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+          "provider": "FreeCodeCamp"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: NLP Foundations & API Integration",
+      "description": "Understand Natural Language Processing (NLP) basics and learn how to interact with commercial and open-source LLM APIs.",
+      "estimatedWeeks": 6,
+      "skills": ["Natural Language Processing", "Tokenization & Embeddings", "OpenAI & Anthropic APIs", "Hugging Face Ecosystem", "Prompt Engineering Techniques"],
+      "projects": [
+        {
+          "name": "Smart Prompt CLI Playground",
+          "description": "An interactive terminal playground that optimizes user prompts and templates using system roles, few-shot examples, and chain-of-thought instructions."
+        },
+        {
+          "name": "Automated Content Summarizer",
+          "description": "A web dashboard that takes long articles, extracts core topics using LLM APIs, and generates structured executive summaries."
+        }
+      ],
+      "resources": [
+        {
+          "name": "ChatGPT Prompt Engineering for Developers",
+          "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+          "provider": "DeepLearning.AI"
+        },
+        {
+          "name": "Hugging Face NLP Course",
+          "url": "https://huggingface.co/learn/nlp-course/",
+          "provider": "Hugging Face"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: RAG & Vector Databases",
+      "description": "Build Retrieval-Augmented Generation (RAG) pipelines to search over private documents and feed dynamic context to LLMs.",
+      "estimatedWeeks": 6,
+      "skills": ["Vector Databases (ChromaDB, Pinecone, pgvector)", "Semantic Search", "Document Chunking Strategies", "Text Embeddings Integration", "LangChain & LlamaIndex Frameworks"],
+      "projects": [
+        {
+          "name": "Ask-My-PDF chatbot",
+          "description": "A local web application that accepts PDF uploads, chunks and indexes them into a vector database, and lets users converse with the documents."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Vector Databases: From Embeddings to Applications",
+          "url": "https://www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/",
+          "provider": "DeepLearning.AI"
+        },
+        {
+          "name": "LangChain for LLM Application Development",
+          "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+          "provider": "DeepLearning.AI"
+        },
+        {
+          "name": "Pinecone Learning Center",
+          "url": "https://www.pinecone.io/learn/",
+          "provider": "Pinecone"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: AI Agents & Advanced Workflows",
+      "description": "Create autonomous AI agents capable of reasoning, calling tools (APIs, databases, search), and executing complex multi-step workflows.",
+      "estimatedWeeks": 8,
+      "skills": ["ReAct Reasoning Loop", "LangGraph / CrewAI Agent Orchestration", "Function Calling & Tool Use", "Memory Systems for Agents", "Guardrails & Output Validation"],
+      "projects": [
+        {
+          "name": "Automated Research & Writing Agent",
+          "description": "An agent that uses web search and academic APIs to gather facts, structures them, outlines sections, and writes draft blog posts autonomously."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Build AI Agents with LangGraph",
+          "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/",
+          "provider": "DeepLearning.AI"
+        },
+        {
+          "name": "CrewAI Documentation & Tutorials",
+          "url": "https://docs.crewai.com/",
+          "provider": "CrewAI Official"
+        },
+        {
+          "name": "Introduction to AI Agents",
+          "url": "https://www.freecodecamp.org/news/introduction-to-ai-agents/",
+          "provider": "FreeCodeCamp"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Open-Source Models, Fine-Tuning & MLOps",
+      "description": "Run open-source LLMs locally, understand quantization, explore parameter-efficient fine-tuning (PEFT), and deploy GenAI apps in production.",
+      "estimatedWeeks": 8,
+      "skills": ["Local LLM execution (Ollama, vLLM)", "Quantization (GGUF, AWQ)", "Fine-Tuning (LoRA, QLoRA)", "GenAI Application Deployment", "Model Evaluation & Latency Monitoring"],
+      "projects": [
+        {
+          "name": "Enterprise RAG with Local LLM & pgvector",
+          "description": "Deploy a complete RAG application powered entirely by a fine-tuned local Llama 3 model running on local servers, with Langfuse instrumentation for tracing."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Finetuning Large Language Models",
+          "url": "https://www.deeplearning.ai/short-courses/finetuning-large-language-models/",
+          "provider": "DeepLearning.AI"
+        },
+        {
+          "name": "Ollama Complete Guide",
+          "url": "https://ollama.com/blog",
+          "provider": "Ollama Blog"
+        }
+      ]
+    }
+  ]
+}

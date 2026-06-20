@@ -1,0 +1,149 @@
+{
+  "id": "data-scientist",
+  "title": "Data Scientist",
+  "description": "Learn to extract meaningful insights from complex datasets, build predictive statistical models, design machine learning systems, and present data-driven narratives.",
+  "marketDemand": "High",
+  "avgSalary": "$110,000 - $155,000",
+  "difficulty": "Advanced",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Mathematics, Statistics & Python Foundations",
+      "description": "Master core Python scripting, data formatting, statistics, linear algebra, and data science notebooks.",
+      "estimatedWeeks": 5,
+      "skills": ["Python for Data Science", "Descriptive & Inferential Statistics", "Linear Algebra & Calculus Basics", "Jupyter Notebooks", "Git Version Control"],
+      "projects": [
+        {
+          "name": "Statistical Analyzer Toolkit",
+          "description": "A Python tool calculating confidence intervals, running hypothesis tests, and producing correlation tables on input datasets."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Python for Data Analysis Course",
+          "url": "https://www.freecodecamp.org/news/python-for-data-analysis-with-pandas-numpy-and-matplotlib/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Introduction to Probability and Statistics",
+          "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2014/",
+          "provider": "MIT OpenCourseWare"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: Data Wrangling & SQL Datastores",
+      "description": "Learn to extract datasets, execute advanced SQL queries, clean messy columns, and format raw records using Pandas.",
+      "estimatedWeeks": 5,
+      "skills": ["SQL Database Queries (Joins, CTEs)", "Pandas & NumPy Libraries", "Data Cleaning Techniques", "Data Aggregation & Grouping", "Handling Missing Data"],
+      "projects": [
+        {
+          "name": "E-Commerce Transaction SQL Audit",
+          "description": "Write database scripts and Pandas code to isolate anomalies, clean transaction lists, and extract quarterly buyer cohorts."
+        },
+        {
+          "name": "Messy Sensor Data Cleaner",
+          "description": "A automated python pipeline parsing timezone offsets, filling empty fields, and standardizing ranges of IoT temperature streams."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Kaggle Learn SQL",
+          "url": "https://www.kaggle.com/learn/intro-to-sql",
+          "provider": "Kaggle Course"
+        },
+        {
+          "name": "Pandas Official Tutorials",
+          "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+          "provider": "Pandas Docs"
+        },
+        {
+          "name": "W3Schools Python Database Integration",
+          "url": "https://www.w3schools.com/python/python_mysql_getstarted.asp",
+          "provider": "W3Schools"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Exploratory Data Analysis & Visualizations",
+      "description": "Create beautiful statistical charts, map distributions, detect patterns, and build dashboards.",
+      "estimatedWeeks": 4,
+      "skills": ["Matplotlib & Seaborn Libraries", "Data Distribution Visualizations", "Correlation & Covariance Analysis", "Feature Outlier Detection", "Dashboard Construction (Streamlit / Dash)"],
+      "projects": [
+        {
+          "name": "Global Climate Anomalies Dashboard",
+          "description": "A Streamlit web application running interactive maps, scatter graphs, and filters exploring global weather anomalies across 50 years."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Data Visualization with Python Course",
+          "url": "https://www.freecodecamp.org/news/data-visualization-with-python-and-seaborn-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Streamlit Documentation & Examples",
+          "url": "https://docs.streamlit.io/",
+          "provider": "Streamlit Official"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: Classical Machine Learning & Feature Engineering",
+      "description": "Implement regression, classification, clustering, hyperparameter tuning, and data preparation.",
+      "estimatedWeeks": 6,
+      "skills": ["Scikit-Learn Ecosystem", "Regression Models (Linear, Ridge)", "Classification Models (Trees, Random Forest)", "Unsupervised Clustering (K-Means)", "Feature Engineering & Scaling"],
+      "projects": [
+        {
+          "name": "Real Estate Valuation Predictor",
+          "description": "A machine learning pipeline engineering home attributes, training random forest regressors, and deploying a local prediction API."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Machine Learning with Python",
+          "url": "https://www.freecodecamp.org/news/machine-learning-with-python-and-scikit-learn/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Introduction to Machine Learning (Kaggle)",
+          "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+          "provider": "Kaggle Learn"
+        },
+        {
+          "name": "StatQuest with Josh Starmer",
+          "url": "https://www.youtube.com/@statquest",
+          "provider": "StatQuest (YouTube)"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Deep Learning, NLP & Model Operations",
+      "description": "Understand neural networks, build text classification models, deploy models, and manage code cycles.",
+      "estimatedWeeks": 6,
+      "skills": ["Neural Network Foundations", "TensorFlow / PyTorch basics", "Natural Language Processing (NLP)", "Model Deployment (Flask/FastAPI, Docker)", "MLOps & Experiment Tracking (MLflow)"],
+      "projects": [
+        {
+          "name": "Product Review Sentiment Classifier API",
+          "description": "Train a neural network classifier using PyTorch on text datasets, wrap the model in a FastAPI server, and package it using Docker."
+        }
+      ],
+      "resources": [
+        {
+          "name": "PyTorch for Deep Learning Course",
+          "url": "https://www.freecodecamp.org/news/pytorch-for-deep-learning-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Fast.ai Practical Deep Learning",
+          "url": "https://course.fast.ai/",
+          "provider": "Fast.ai"
+        }
+      ]
+    }
+  ]
+}

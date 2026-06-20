@@ -1,0 +1,149 @@
+{
+  "id": "backend-developer",
+  "title": "Backend Systems Engineer",
+  "description": "Learn to engineer resilient database systems, secure user authentication systems, scalable REST/GraphQL APIs, and cloud infrastructure pipelines.",
+  "marketDemand": "High",
+  "avgSalary": "$95,000 - $145,000",
+  "difficulty": "Intermediate",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Languages & Runtime Environments",
+      "description": "Establish software engineering fundamentals. Master Node.js (JavaScript/TypeScript) or Python basics along with package managers.",
+      "estimatedWeeks": 4,
+      "skills": ["JavaScript / TypeScript or Python", "Node.js Event Loop & Callstack", "HTTP/HTTPS Protocol Essentials", "Package Managers (NPM, Pipenv)", "Git Version Control"],
+      "projects": [
+        {
+          "name": "Local Directory Command Line Utility",
+          "description": "A terminal CLI scripting tool that parses local file configurations, groups folders by extension, and generates statistics."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Node.js Tutorial for Beginners",
+          "url": "https://www.freecodecamp.org/news/introduction-to-nodejs/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "MDN Web Server Introduction",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps",
+          "provider": "MDN Web Docs"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: API Frameworks & Routing Basics",
+      "description": "Expose logic to network clients. Design standard HTTP routes, handle query structures, write custom middleware, and validate request payloads.",
+      "estimatedWeeks": 5,
+      "skills": ["Express.js or FastAPI Frameworks", "REST API Design Best Practices", "Custom Request Middleware", "Zod / Pydantic Data Validations", "CORS Configuration & Security Headers"],
+      "projects": [
+        {
+          "name": "E-Commerce Inventory Control API",
+          "description": "A REST API validating product models, managing stocks via JSON files, and generating custom error feedback."
+        },
+        {
+          "name": "Weather Proxy Middleware Server",
+          "description": "An intermediate proxy caching external weather responses, wrapping routes, and enforcing rate limiting thresholds."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Express.js Routing Guide",
+          "url": "https://expressjs.com/en/guide/routing.html",
+          "provider": "Express Official"
+        },
+        {
+          "name": "FastAPI Course for Beginners",
+          "url": "https://www.freecodecamp.org/news/fastapi-quickstart-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Postman API Testing Basics",
+          "url": "https://learning.postman.com/docs/getting-started/introduction/",
+          "provider": "Postman Docs"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Database Architectures & ORMs",
+      "description": "Integrate persistent storage layers. Explore SQL vs NoSQL. Connect code via Object-Relational/Document Mappers (ORMs/ODMs).",
+      "estimatedWeeks": 6,
+      "skills": ["Relational Databases (PostgreSQL)", "Document Datastores (MongoDB)", "SQL Schema Designs & Foreign Keys", "Prisma ORM / Mongoose Integration", "Database Migrations & Seedings"],
+      "projects": [
+        {
+          "name": "Academic Gradebook Database Server",
+          "description": "Connect code to a PostgreSQL database via Prisma, implement student-course mappings, and design structured query search routes."
+        }
+      ],
+      "resources": [
+        {
+          "name": "PostgreSQL Tutorial for Beginners",
+          "url": "https://www.postgresqltutorial.com/",
+          "provider": "PostgreSQL Tutorial"
+        },
+        {
+          "name": "MongoDB University Basics",
+          "url": "https://learn.mongodb.com/",
+          "provider": "MongoDB Inc."
+        },
+        {
+          "name": "Database Design Course",
+          "url": "https://www.freecodecamp.org/news/database-design-full-course/",
+          "provider": "FreeCodeCamp"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: Security, Auth & Caching Solutions",
+      "description": "Protect application integrity. Encrypt secrets, structure JWT session logins, protect APIs, and implement fast memory caches.",
+      "estimatedWeeks": 5,
+      "skills": ["Password Hashing (bcrypt)", "JWT (JSON Web Tokens) Authentication", "RBAC (Role-Based Access Control)", "Redis Memory Caching", "API Rate Limiting Mechanisms"],
+      "projects": [
+        {
+          "name": "Secure Blog Platform API",
+          "description": "A backend enabling logins, verifying roles (Admin vs Author), and saving popular post payloads inside Redis cache."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Web Security Fundamentals",
+          "url": "https://www.freecodecamp.org/news/web-security-fundamentals/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Redis Crash Course",
+          "url": "https://redis.io/university/",
+          "provider": "Redis Labs"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Cloud Operations, Docker & WebSockets",
+      "description": "Prepare applications for scaling. Containerize code, handle concurrent server streaming, and set up CI/CD workflows.",
+      "estimatedWeeks": 6,
+      "skills": ["Docker Containerization", "WebSocket Connections (Socket.io)", "Linux Server Administration basics", "CI/CD Pipelines (GitHub Actions)", "Cloud Platforms (AWS, Render, Heroku)"],
+      "projects": [
+        {
+          "name": "Production-Grade Chat Infrastructure",
+          "description": "A Docker-containerized WebSocket chat app connected to a Redis pub/sub layer and deployed to the cloud via GitHub Actions."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Docker Containerization Guide",
+          "url": "https://www.freecodecamp.org/news/docker-simplified-for-beginners-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "GitHub Actions CI/CD Basics",
+          "url": "https://docs.github.com/en/actions",
+          "provider": "GitHub Documentation"
+        }
+      ]
+    }
+  ]
+}

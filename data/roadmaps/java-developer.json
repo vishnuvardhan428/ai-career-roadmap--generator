@@ -1,0 +1,149 @@
+{
+  "id": "java-developer",
+  "title": "Java Enterprise Developer",
+  "description": "Learn to develop scalable backend architectures, microservices, and enterprise applications using Java, Spring Boot, Hibernate, and modern cloud infrastructures.",
+  "marketDemand": "High & Stable",
+  "avgSalary": "$95,000 - $140,000",
+  "difficulty": "Intermediate",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Java Fundamentals & OOP",
+      "description": "Master Java basics, object-oriented programming (OOP), memory management, and file systems.",
+      "estimatedWeeks": 4,
+      "skills": ["Java Syntax & Control Flow", "OOP Principles (Inheritance, Polymorphism)", "Exception Handling", "Java Collections Framework", "File I/O and Streams"],
+      "projects": [
+        {
+          "name": "Library Management System",
+          "description": "A console-based application managing users, books, and rentals using OOP structures and serialization for data storage."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Java Programming for Beginners",
+          "url": "https://www.freecodecamp.org/news/java-programming-for-beginners-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Oracle Java Tutorials",
+          "url": "https://docs.oracle.com/javase/tutorial/",
+          "provider": "Oracle Docs"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: Advanced Java & Build Tools",
+      "description": "Dive deep into multithreading, concurrency, generic programming, and build automation frameworks.",
+      "estimatedWeeks": 5,
+      "skills": ["Java Multithreading & Concurrency", "Generics & Annotations", "Lambda Expressions & functional interfaces", "Maven / Gradle Build Automation", "JUnit 5 Unit Testing & Mockito"],
+      "projects": [
+        {
+          "name": "Multi-threaded Web Scraper",
+          "description": "A concurrent Java program utilizing ExecutorServices and Future tasks to download, parse, and analyze website data in parallel."
+        },
+        {
+          "name": "Custom Command Line Parser Utility",
+          "description": "A reusable packaged library utilizing Generics and Custom Annotations to parse command-line arguments dynamically."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Advanced Java Programming Tutorial",
+          "url": "https://www.youtube.com/watch?v=34g05w6Zsz8",
+          "provider": "FreeCodeCamp (YouTube)"
+        },
+        {
+          "name": "Baeldung Java Tutorials",
+          "url": "https://www.baeldung.com/",
+          "provider": "Baeldung"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Database Integration & Web Basics",
+      "description": "Connect Java code with relational databases, write SQL, and understand JDBC and ORMs.",
+      "estimatedWeeks": 5,
+      "skills": ["SQL & Relational Databases (PostgreSQL)", "JDBC (Java Database Connectivity)", "Hibernate ORM & JPA", "HTTP Protocol & Servlet basics", "REST API concepts"],
+      "projects": [
+        {
+          "name": "E-Commerce Backend API (JPA)",
+          "description": "A RESTful backend service built on raw Servlets/JPA to manage products, inventory databases, and user checkout carts."
+        }
+      ],
+      "resources": [
+        {
+          "name": "SQL & Databases Course",
+          "url": "https://www.freecodecamp.org/news/sql-and-databases-full-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Hibernate & JPA Course",
+          "url": "https://www.youtube.com/watch?v=2nF90V5lsqg",
+          "provider": "Amigoscode (YouTube)"
+        },
+        {
+          "name": "W3Schools SQL Tutorial",
+          "url": "https://www.w3schools.com/sql/",
+          "provider": "W3Schools"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: Spring Boot Core & Web Frameworks",
+      "description": "Accelerate development using Spring Framework, dependency injection, and REST controllers.",
+      "estimatedWeeks": 6,
+      "skills": ["Spring Core & Dependency Injection", "Spring Boot Web (MVC)", "Spring Data JPA", "Spring Security & JWT Authentication", "Validation & Exception Handling"],
+      "projects": [
+        {
+          "name": "Task Planner REST API",
+          "description": "A secure task-tracking service offering JWT-based authentication, user roles, project workspaces, and CRUD database integration."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Spring Boot Tutorial for Beginners",
+          "url": "https://www.freecodecamp.org/news/spring-boot-tutorial-for-beginners-course/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Spring.io Guides",
+          "url": "https://spring.io/guides",
+          "provider": "Spring Official"
+        },
+        {
+          "name": "Java Brains Spring Boot Guide",
+          "url": "https://javabrains.io/",
+          "provider": "Java Brains"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Enterprise Microservices & Cloud MLOps",
+      "description": "Build distributed architectures, connect microservices, and deploy using Docker and cloud platforms.",
+      "estimatedWeeks": 8,
+      "skills": ["Microservices Architecture", "Spring Cloud (Eureka, Gateway)", "Docker Containers", "CI/CD Pipelines (GitHub Actions)", "RabbitMQ / Kafka Messaging Queue"],
+      "projects": [
+        {
+          "name": "Microservice-Based Ride-Hailing Backend",
+          "description": "A modular system consisting of separate services for users, drivers, routing, and invoicing, interacting via Eureka and RabbitMQ queues."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Microservices with Spring Boot and Spring Cloud",
+          "url": "https://www.youtube.com/watch?v=y8IpQAhr1dQ",
+          "provider": "Java Guides (YouTube)"
+        },
+        {
+          "name": "Docker for Beginners",
+          "url": "https://www.freecodecamp.org/news/docker-simplified-for-beginners-course/",
+          "provider": "FreeCodeCamp"
+        }
+      ]
+    }
+  ]
+}

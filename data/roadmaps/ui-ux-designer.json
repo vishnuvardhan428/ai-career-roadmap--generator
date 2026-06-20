@@ -1,0 +1,149 @@
+{
+  "id": "ui-ux-designer",
+  "title": "UI/UX Designer",
+  "description": "Learn to research user behaviors, structure information architectures, craft beautiful visual interfaces, and build high-fidelity interactive prototypes.",
+  "marketDemand": "High",
+  "avgSalary": "$85,000 - $125,000",
+  "difficulty": "Beginner-Friendly",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Foundations of Design & Human-Computer Interaction",
+      "description": "Discover design principles, color theory, layout grids, typography systems, and the basics of how humans interact with machines.",
+      "estimatedWeeks": 4,
+      "skills": ["Color Theory & Psychology", "Grid Systems (8pt Grid)", "Typography Hierarchy", "Visual Dominance & Alignment", "HCI Principles (Gestalt laws)"],
+      "projects": [
+        {
+          "name": "Design Copycat Challenge",
+          "description": "Recreate 5 popular web app layouts pixel-for-pixel in Figma to build hand-eye coordination with alignment, color, and text metrics."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Graphic Design Basics",
+          "url": "https://www.freecodecamp.org/news/graphic-design-course-for-beginners/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "Interaction Design Foundation Articles",
+          "url": "https://www.interaction-design.org/literature",
+          "provider": "IxDF"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: User Research & Information Architecture",
+      "description": "Learn to conduct interviews, document user personas, structure navigation maps, and sketch out initial ideas via wireframes.",
+      "estimatedWeeks": 5,
+      "skills": ["User Interview Protocols", "Persona Development", "User Journey Mapping", "Card Sorting & Tree Testing", "Low-Fidelity Wireframing"],
+      "projects": [
+        {
+          "name": "Local Grocery App Case Study",
+          "description": "Conduct user interviews, design user personas, map paths, and outline wireframes to solve shopping delays."
+        },
+        {
+          "name": "SaaS Workspace Content Structure",
+          "description": "Run card sorting tests and sketch site architecture/flows for a complex team-workspace platform."
+        }
+      ],
+      "resources": [
+        {
+          "name": "UX Research Methods Guide",
+          "url": "https://www.nngroup.com/articles/ux-research-methods-by-strategy-dimension/",
+          "provider": "Nielsen Norman Group"
+        },
+        {
+          "name": "UX Fundamentals Course",
+          "url": "https://www.coursera.org/specializations/google-ux-design",
+          "provider": "Google / Coursera (Free to Audit)"
+        },
+        {
+          "name": "Law of UX Checklist",
+          "url": "https://lawsofux.com/",
+          "provider": "Jon Yablonski"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Mastering Figma & Design Systems",
+      "description": "Acquire advanced Figma capabilities, create auto-layouts, manage atomic styles, and build reusable component systems.",
+      "estimatedWeeks": 6,
+      "skills": ["Figma Auto-Layout 5.0", "Component Variants & Properties", "Local Variables & Tokens", "Design Library Architecture", "Atomic Design Methodology"],
+      "projects": [
+        {
+          "name": "Interactive UI Component Kit",
+          "description": "Develop a unified Figma design system containing responsive buttons, menus, inputs, forms, and tables that adapt to dark themes."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Figma Youtube Tutorials",
+          "url": "https://www.youtube.com/c/figma",
+          "provider": "Figma Official"
+        },
+        {
+          "name": "Material Design Guidelines",
+          "url": "https://m3.material.io/",
+          "provider": "Google Design"
+        },
+        {
+          "name": "Apple Human Interface Guidelines",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/",
+          "provider": "Apple"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: High-Fidelity Prototyping & Accessibility",
+      "description": "Construct high-fidelity interactive screens, add smart animations, check accessibility rules (WCAG), and prepare specs for devs.",
+      "estimatedWeeks": 5,
+      "skills": ["Smart Animate & Transition curves", "Interactive Figma Components", "Accessibility (WCAG 2.2 Standards)", "Color Contrast Audits", "Developer Hand-off Documentation"],
+      "projects": [
+        {
+          "name": "Fintech Dashboard High-Fi Prototype",
+          "description": "A high-fidelity finance dashboard containing interactive charts, card swipe transactions, modal popups, and full accessibility notes."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "provider": "W3C WAI"
+        },
+        {
+          "name": "A11y Project Checklist",
+          "url": "https://www.a11yproject.com/checklist/",
+          "provider": "The A11y Project"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Usability Testing & Portfolio Showcase",
+      "description": "Test prototypes on real users, collect qualitative insights, refine designs, and build case studies on visual portfolio websites.",
+      "estimatedWeeks": 6,
+      "skills": ["Moderated Usability Sessions", "System Usability Scale (SUS)", "A/B Layout Testing", "Portfolio Case Study Writing", "Self-Branding & Presentation"],
+      "projects": [
+        {
+          "name": "Full-Service Travel App Portfolio Case",
+          "description": "Consolidate research, wireframes, user testing logs, design systems, and finalized high-fidelity screens into a web case study."
+        }
+      ],
+      "resources": [
+        {
+          "name": "UX Portfolio Building Guide",
+          "url": "https://www.uxfol.io/blog",
+          "provider": "UXfolio Blog"
+        },
+        {
+          "name": "Behance & Dribbble Showcases",
+          "url": "https://www.behance.net/",
+          "provider": "Adobe Behance"
+        }
+      ]
+    }
+  ]
+}

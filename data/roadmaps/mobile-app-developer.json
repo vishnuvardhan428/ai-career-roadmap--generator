@@ -1,0 +1,149 @@
+{
+  "id": "mobile-app-developer",
+  "title": "Mobile App Developer",
+  "description": "Learn to design, develop, and publish high-performance cross-platform and native mobile applications for iOS and Android using React Native, Flutter, and native APIs.",
+  "marketDemand": "High",
+  "avgSalary": "$90,000 - $135,000",
+  "difficulty": "Intermediate",
+  "phases": [
+    {
+      "phaseId": 1,
+      "title": "Phase 1: Foundations of Mobile Development & Layouts",
+      "description": "Understand core mobile constraints. Master flex layout parameters, local navigation systems, and platform-specific interface guidelines.",
+      "estimatedWeeks": 4,
+      "skills": ["JavaScript / Dart Languages", "Mobile UI Layout (Flexbox for Mobile)", "Responsive Screen Scaling", "Basic Device Navigation", "Git Version Control"],
+      "projects": [
+        {
+          "name": "Recipe Finder App UI",
+          "description": "A responsive app UI showing lists of recipe cards, custom category filter tabs, and detail pages with slide transitions."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Dart Programming Tutorial",
+          "url": "https://www.freecodecamp.org/news/learn-dart-programming/",
+          "provider": "FreeCodeCamp"
+        },
+        {
+          "name": "React Native Fundamentals",
+          "url": "https://reactnative.dev/docs/getting-started",
+          "provider": "React Native Official Docs"
+        }
+      ]
+    },
+    {
+      "phaseId": 2,
+      "title": "Phase 2: Navigation Patterns & State Management",
+      "description": "Manage multi-screen layout flows, transitions, sidebar menus, and complex interactive page states.",
+      "estimatedWeeks": 5,
+      "skills": ["React Navigation or GoRouter (Flutter)", "State Management (Redux/Zustand or Bloc/Provider)", "App Lifecycle Events", "Persistent Memory (MMKV, Hive)", "User Input Validation & Keyboard Handling"],
+      "projects": [
+        {
+          "name": "Interactive Habit Tracker App",
+          "description": "A multi-view app showing weekly calendar views, customizable habits, and charts of progress persisted in offline database storage."
+        },
+        {
+          "name": "Local Notes Planner",
+          "description": "A workspace app for note compiling, categorization tags, markdown parsing, and automatic search queries."
+        }
+      ],
+      "resources": [
+        {
+          "name": "React Navigation Guides",
+          "url": "https://reactnavigation.org/",
+          "provider": "React Navigation Docs"
+        },
+        {
+          "name": "Flutter State Management Guide",
+          "url": "https://docs.flutter.dev/data-and-backend/state-mgmt/intro",
+          "provider": "Flutter Team"
+        },
+        {
+          "name": "Zustand State Guide for Mobile",
+          "url": "https://zustand-demo.pmnd.rs/",
+          "provider": "Poimandres"
+        }
+      ]
+    },
+    {
+      "phaseId": 3,
+      "title": "Phase 3: Network Operations & Native Features",
+      "description": "Fetch remote endpoints, cache outputs, integrate device cameras, access location permissions, and trigger image uploads.",
+      "estimatedWeeks": 6,
+      "skills": ["REST/GraphQL API Client Integrations", "Offline-first Syncing Methods", "Location APIs & Map Kit integrations", "Camera, Media Library, & Storage Access", "App Permissions Framework"],
+      "projects": [
+        {
+          "name": "Local Photo Explorer App",
+          "description": "An app requesting location permission, fetching weather data, letting users capture photos, and marking images on a live map."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Expo Camera & Location docs",
+          "url": "https://docs.expo.dev/versions/latest/sdk/camera/",
+          "provider": "Expo Official Docs"
+        },
+        {
+          "name": "Axios & Fetch Guide for Mobile",
+          "url": "https://www.youtube.com/watch?v=1t1_A1Zs7gY",
+          "provider": "FreeCodeCamp (YouTube)"
+        },
+        {
+          "name": "W3Schools HTTP fetch Guide",
+          "url": "https://www.w3schools.com/js/js_api_fetch.asp",
+          "provider": "W3Schools"
+        }
+      ]
+    },
+    {
+      "phaseId": 4,
+      "title": "Phase 4: Notifications & Analytics integrations",
+      "description": "Set up remote push notifications, configure analytics hubs, track performance, and handle background processes.",
+      "estimatedWeeks": 5,
+      "skills": ["Push Notifications (FCM / APNs)", "Local Reminders Scheduling", "App Event Analytics (Firebase)", "Crash Reporting (Crashlytics)", "Background Tasks & Schedulers"],
+      "projects": [
+        {
+          "name": "Crypto Pricing Alerts App",
+          "description": "An app checking pricing limits in the background, firing local device alerts, and tracking user screen metrics in Firebase."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Firebase Cloud Messaging Guide",
+          "url": "https://firebase.google.com/docs/cloud-messaging",
+          "provider": "Firebase Official"
+        },
+        {
+          "name": "Expo Notifications Reference",
+          "url": "https://docs.expo.dev/versions/latest/sdk/notifications/",
+          "provider": "Expo Team"
+        }
+      ]
+    },
+    {
+      "phaseId": 5,
+      "title": "Phase 5: Store Deployment & Native App Bundles",
+      "description": "Understand code-signing procedures, generate Android AAB/APK bundles, configure iOS provision assets, and upload builds to App/Play Stores.",
+      "estimatedWeeks": 6,
+      "skills": ["Google Play Console Setup", "Apple App Store Connect Portal", "Native Code Signing (Keystores, Profiles)", "Expo EAS Builds / Flutter Fastlane", "App Store Guidelines & App Reviews"],
+      "projects": [
+        {
+          "name": "Published App Store Portfolio App",
+          "description": "Assemble a final project, compile Android and iOS release packages using EAS or Fastlane, and configure review checklists."
+        }
+      ],
+      "resources": [
+        {
+          "name": "App Store Publishing Guidelines",
+          "url": "https://developer.apple.com/app-store/review/guidelines/",
+          "provider": "Apple Developer"
+        },
+        {
+          "name": "Google Play Console Publishing Guide",
+          "url": "https://developer.android.com/studio/publish",
+          "provider": "Google Android Team"
+        }
+      ]
+    }
+  ]
+}
